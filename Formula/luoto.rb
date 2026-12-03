@@ -1,30 +1,30 @@
 class Luoto < Formula
   desc "Create and manage supply-chain-safe dev sandboxes"
   homepage "https://github.com/eetu/luoto"
-  version "0.8.3"
+  version "0.8.4"
   license "MIT"
 
   on_macos do
     # Desktop notifications under luoto's own name; osascript's come from Script Editor.
     depends_on "terminal-notifier"
     on_arm do
-      url "https://github.com/eetu/luoto/releases/download/v0.8.3/luoto-0.8.3-aarch64-apple-darwin.tar.gz"
-      sha256 "3490add6fdd96afc38226829415691c880610f501cf7a1b0fe8c2aad2ee68aef"
+      url "https://github.com/eetu/luoto/releases/download/v0.8.4/luoto-0.8.4-aarch64-apple-darwin.tar.gz"
+      sha256 "7cb338a356f093e4c70feb011f8c0a5a4faa2f9f0c307fbf8ba83cbb99d35cf8"
     end
     on_intel do
-      url "https://github.com/eetu/luoto/releases/download/v0.8.3/luoto-0.8.3-x86_64-apple-darwin.tar.gz"
-      sha256 "91202ce2299972d78f7269110bc17b7fe024a17ff6f1f5f4f6f00ef49e1ea65c"
+      url "https://github.com/eetu/luoto/releases/download/v0.8.4/luoto-0.8.4-x86_64-apple-darwin.tar.gz"
+      sha256 "5fa0a4e3ccc3a3f4f9e4f35cf000149be254b13024029c7398a757daf21a6613"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/eetu/luoto/releases/download/v0.8.3/luoto-0.8.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8990ad759ace304a2e4de5b1c6d903e0fe325ab9f7b52d1bb90f5627584a72fe"
+      url "https://github.com/eetu/luoto/releases/download/v0.8.4/luoto-0.8.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "81f17bc98ed7732b75935ebeec500d1dbda31233923818894c66e57120cbf2dd"
     end
     on_intel do
-      url "https://github.com/eetu/luoto/releases/download/v0.8.3/luoto-0.8.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c9434c4e0d51111d4d4521acc75340cae37418cbd31c168b850d9bfc1b40a07a"
+      url "https://github.com/eetu/luoto/releases/download/v0.8.4/luoto-0.8.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "30a29deb15cc364399b9f7892867e2a84d70ad4e390fa14583462952fae7d783"
     end
   end
 
